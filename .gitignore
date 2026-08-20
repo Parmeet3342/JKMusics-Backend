@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Uploaded files / local storage
+uploads/
+
+# Generated/public runtime files
+public/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# macOS metadata
+__MACOSX/
+
+# Coverage
+coverage/
+
+# Build output
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Debug files
+*.pid
+*.seed
